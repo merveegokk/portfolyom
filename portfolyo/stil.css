@@ -1,0 +1,382 @@
+
+:root {
+    /* Ana Renkler (Bej ve Kahve Tonları) */
+    --clr-light-bej: #F5F1E8;     /* Header Zemin */
+    --clr-cream: #FFFEF9;         /* Hakkımda/Projeler Zemin */
+    --clr-lavender-bej: #EDE7E3;  /* Beceriler Zemin */
+    --clr-soft-green-bej: #E8E5DA;/* İletişim Zemin */
+    --clr-dark-bej: #C9BFB0;      /* Footer Zemin */
+    --clr-dark-brown: #8B7355;    /* Ana Yazı Rengi */
+
+    /* Vurgu Renkleri */
+    --clr-soft-green: #C9D5B5;    /* Butonlar */
+    --clr-pastel-orange: #F4D9C6; /* İkon alanları */
+    --clr-soft-pink: #E8CFC8;     /* Proje kart çerçevesi */
+    
+    /* Hero Gradient Ayarları */
+    --clr-pink-start: #FAF0E6;
+    --clr-bej-end: #d3e1cc31;
+
+    /* Genel Tasarım Ayarları */
+    --shadow-light: 0 4px 16px rgba(0, 0, 0, 0.08); /* Yumuşak gölge */
+    --border-radius-large: 18px; /* Kartlar ve Bölümler için Köşe */
+}
+
+/* Temel Sıfırlama */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    line-height: 1.6;
+    color: var(--clr-dark-brown);
+    background-color: var(--clr-light-bej); 
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+/* Renk Yardımcı Sınıfları */
+.bg-cream { background-color: var(--clr-cream); }
+.bg-dark-bej { background-color: var(--clr-dark-bej); }
+.text-white { color: white !important; }
+
+/* Kapsayıcı Stilini Uygulama (İçeriği Ortalar) */
+.ust-menu-kutu, .ust-bolum-icerik, .hakkimda-kutu, .beceriler-kutu, .projeler-kutu, .iletisim-kutu {
+    max-width: 1100px;
+    margin: 0 auto; 
+    padding: 0 20px; 
+}
+
+
+.ust-bolum, .hakkimda-bolum, .beceriler-bolum, .projeler-bolum, .iletisim-bolum {
+    padding: 80px 0;
+}
+
+
+
+/* 1. UST-MENU */
+.ust-menu {
+    background-color: var(--clr-light-bej);
+    padding: 15px 0;
+}
+
+.ust-menu-kutu {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: var(--clr-dark-brown);
+}
+
+.menu {
+    display: flex;
+    gap: 25px; 
+}
+
+.menu-link {
+    text-decoration: none;
+    font-weight: 500;
+    color: var(--clr-dark-brown);
+}
+
+
+/* 2. UST-BOLUM  */
+.ust-bolum {
+    background-image: linear-gradient(
+        to bottom, 
+        var(--clr-pink-start), 
+        var(--clr-bej-end)
+    );
+    border-radius: var(--border-radius-large); 
+    margin: 20px auto; 
+    padding: 60px 20px;
+    text-align: center; 
+    max-width: 70%; 
+    box-shadow: var(--shadow-light); 
+}
+        
+.ust-bolum h1 {
+    font-size: 2.8rem;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.alt-yazi {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Profil Fotoğrafı */
+.profil-foto-kutu {
+    display: inline-block; 
+    border-radius: 50%; 
+    overflow: hidden;
+    width: 150px; 
+    height: 150px;
+    border: 4px solid white; 
+    box-shadow: var(--shadow-light);
+    margin: 0 auto 15px;
+}
+
+.profil-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Sosyal Medya Butonları */
+.sosyal-medya .buton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%; 
+    text-decoration: none;
+    color: white; 
+    font-weight: bold;
+    margin: 0 5px;
+    background-color: var(--clr-soft-green); 
+}
+
+
+/* 3. HAKKIMDA BÖLÜMÜ */
+.hakkimda-bolum {
+    background-color: var(--clr-cream);
+    text-align: center;
+}
+        
+.hakkimda-bolum h2 {
+    margin-bottom: 30px;
+}
+
+/* Hakkımda Kartı Stili */
+.hakkimda-kart {
+    max-width: 700px; 
+    margin: 0 auto; 
+    padding: 30px;
+    border-radius: var(--border-radius-large);
+    box-shadow: var(--shadow-light); 
+    background-color: white; 
+    border: 1px solid #D5CFC0; /* Açık gri-bej kenarlık */
+}
+
+
+/* 4. BECERİLER BÖLÜMÜ */
+
+.beceriler-bolum {
+    background-color: var(--clr-lavender-bej);
+    text-align: center;
+}
+
+.beceriler-bolum h2 {
+    margin-bottom: 40px;
+}
+
+.beceriler-kutu {
+    display: flex;
+    justify-content: center; 
+    gap: 20px; 
+    flex-wrap: wrap; /* Küçük ekranlarda alta kayması için */
+}
+
+.beceri-kart {
+    width: 200px; 
+    padding: 25px;
+    background-color: white;
+    border-radius: var(--border-radius-large);
+    box-shadow: var(--shadow-light);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.beceri-ikon {
+    width: 80px;
+    height: 80px;
+    background-color: var(--clr-pastel-orange);
+    border-radius: 50%; 
+    margin: 0 auto 15px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: white;
+}
+
+/* 5. PROJELER BÖLÜMÜ */
+
+.projeler-bolum {
+    background-color: var(--clr-cream); 
+    text-align: center;
+}
+
+.projeler-bolum h2 {
+    margin-bottom: 40px;
+}
+
+.projeler-kutu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.proje-grid{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.proje-kart {
+    width: 500px; 
+    height: 350px; 
+    background-color: white;
+    padding: 20px;
+    border-radius: var(--border-radius-large);
+    box-shadow: var(--shadow-light);
+    border: 3px solid var(--clr-soft-pink); 
+}
+.projeler-gorsel-kutu{
+    margin-bottom: 15px;
+    border-radius: var(--border-radius-large);
+    overflow: hidden;
+}
+.proje-gorsel{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.proje-kart h3{
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+.proje-kart p {
+    font-size: 0.95rem;
+    color: var(--clr-dark-brown);
+    margin-bottom: 20px;
+}
+
+.proje-linkler {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.proje-linkler a {
+    padding: 8px 15px;
+    border-radius: var(--border-radius-medium);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-detay {
+    background-color: var(--clr-soft-green); /* Soft Yeşil */
+    color: white;
+}
+
+.btn-github {
+    background-color: var(--clr-dark-brown); /* Koyu Kahverengi */
+    color: white;
+}
+.btn-detay:hover {
+    background-color: #d6e3c7;
+}
+.btn-github:hover {
+    background-color: #584836;
+}
+
+
+/* 6. İLETİŞİM BÖLÜMÜ */
+.iletisim-bolum {
+    background-color: var(--clr-soft-green-bej);
+    text-align: center;
+}
+
+.iletisim-bolum h2 {
+    margin-bottom: 20px;
+}
+
+.iletisim-bolum p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+
+.iletisim-bolum .sosyal-medya a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin: 0 8px;
+    background-color: var(--clr-pastel-orange); /* Farklı pastel tonlar kullanabilirsin */
+    color: white;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
+
+
+/* 7. ALT SAYFA (FOOTER) */
+.alt-sayfa {
+    background-color: var(--clr-dark-bej);
+    padding: 20px 0;
+    text-align: center;
+}
+
+.alt-sayfa-icerik {
+    color: white; 
+    font-size: 0.9rem;
+}
+
+
+/* 8. RESPONSIVE AYARLAR (MOBİL UYUM) */
+
+
+@media (max-width: 768px) {
+    
+    .ust-menu-kutu {
+        flex-direction: column; /* Menüyü dikey yap */
+    }
+
+    .main-nav {
+        margin-top: 15px;
+    }
+
+    .ust-bolum, .hakkimda-bolum, .beceriler-bolum, .projeler-bolum, .iletisim-bolum {
+        padding: 50px 0; 
+    }
+
+    .beceriler-kutu, .projeler-kutu {
+        flex-direction: column; /* Kartları alt alta dizmek için */
+        align-items: center;
+    }
+    
+    .beceri-kart, .proje-kart {
+        width: 90%; 
+        max-width: 300px;
+        margin-bottom: 20px;
+    }
+
+    .ust-bolum h1 {
+        font-size: 2rem;
+    }
+
+    .alt-yazi {
+        font-size: 1rem;
+    }
+}

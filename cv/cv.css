@@ -1,0 +1,176 @@
+:root {
+    
+    --clr-light-bej: #F5F1E8;  
+    --clr-krem: #FFF;          
+    --clr-dark-brown: #8B7355;  
+    --clr-vurgu-koyu: #9b2e35;  
+    
+    --shadow-light: 0 5px 20px rgba(0, 0, 0, 0.1); 
+    --border-radius: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+/* 2. GÖVDE VE TEMEL CV KART STİLİ */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--clr-light-bej); 
+    color: var(--clr-dark-brown);
+    padding: 40px 0; 
+}
+
+.cv-kapsayici {
+    max-width: 950px; 
+    min-height: 1000px; 
+    background-color: var(--clr-krem); 
+    margin: 0 auto; 
+    box-shadow: var(--shadow-light); 
+    border-radius: var(--border-radius); 
+    overflow: hidden; 
+}
+
+/* 3. BAŞLIK VE FOTOĞRAF STİLİ */
+
+.ust-bilgi {
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    background-color: var(--clr-light-bej); /* Hafif bej zemin */
+}
+
+.ad {
+    color: var(--clr-vurgu-koyu); 
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.unvan {
+    color: var(--clr-dark-brown); 
+    font-size: 1.1rem;
+}
+
+.profil-foto {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--clr-vurgu-koyu);
+    flex-shrink: 0; 
+}
+
+.ana-ayrac {
+    border: none;
+    height: 3px;
+    background-color: var(--clr-vurgu-koyu);
+    margin: 10px 40px; 
+}
+
+/* 4. İKİ SÜTUNLU YAPI */
+.cv-govde {
+    display: flex; 
+}
+
+.yan-sutun {
+    width: 35%; 
+    background-color: var(--clr-light-bej); 
+}
+
+.ana-sutun {
+    width: 65%; 
+    background-color: var(--clr-krem); 
+}
+
+
+/* 5. YAN SÜTUN İÇERİK STİLLERİ (İLETİŞİM / YETENEKLER) */
+.bolum-kapsayici {
+    padding: 25px 40px;
+}
+
+.yan-sutun h3 {
+    color: var(--clr-vurgu-koyu);
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    /* Ayırıcı çizgi */
+    border-bottom: 1px solid rgba(139, 115, 85, 0.3); 
+    padding-bottom: 5px;
+}
+
+
+.iletisim-link {
+    color: var(--clr-dark-brown); 
+    text-decoration: none; 
+    display: flex; 
+    align-items: center;
+    margin-bottom: 8px; 
+}
+
+.ikon {
+    margin-right: 10px;
+    color: var(--clr-vurgu-koyu); 
+    font-size: 1.1rem;
+}
+
+
+.yetenek-liste {
+    list-style: none; 
+    padding-left: 0; 
+}
+
+.yetenek-item {
+    display: flex; 
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.beceri-ikon {
+    margin-right: 12px;
+    color: var(--clr-vurgu-koyu); 
+    font-size: 1.2rem;
+}
+
+
+/* 6. ANA SÜTUN İÇERİK STİLLERİ  */
+.ana-sutun-bolum {
+    padding: 30px 40px;
+}
+
+
+.ana-sutun h2 {
+    color: var(--clr-vurgu-koyu);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--clr-vurgu-koyu);
+    padding-bottom: 5px;
+}
+
+.item-baslik {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 5px;
+}
+
+.pozisyon, .okul-ad {
+    color: var(--clr-dark-brown);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.tarih {
+    color: rgba(139, 115, 85, 0.8);
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+.aciklama {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
